@@ -1,0 +1,94 @@
+{
+  "admins": [
+    {
+      "id": "1",
+      "name": "EduRent Admin",
+      "email": "admin@edurent.com",
+      "password": "admin123"
+    }
+  ],
+  "students": [
+    {
+      "name": "DHARSIKA SK",
+      "email": "skdharsika@gmail.com",
+      "collegeId": "23isr014",
+      "password": "dharsika14",
+      "id": "ZzNADxb2cuQ"
+    },
+    {
+      "name": "Kavya",
+      "collegeId": "23CSR079",
+      "email": "kavya@kongu.edu",
+      "password": "kavya@123",
+      "id": "hErVoNMa-9I"
+    }
+  ],
+  "items": [
+    {
+      "title": "Calculator",
+      "category": "Lab Gear",
+      "condition": "Used",
+      "maxDays": "3",
+      "pickupSpot": "MSc department(MBA/MCA Block)",
+      "description": "return with the calc cap after using",
+      "image": "",
+      "lenderName": "DHARSIKA SK",
+      "lenderEmail": "skdharsika@gmail.com",
+      "status": "Borrowed",
+      "id": "H35a0vhfm00",
+      "borrowerName": "Kavya",
+      "borrowerEmail": "kavya@kongu.edu"
+    },
+    {
+      "title": "scientific calc",
+      "category": "Lab Gear",
+      "condition": "Like New",
+      "maxDays": "2",
+      "pickupSpot": "Library block",
+      "description": "if need before the date of return, will be contacted",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUJoyRe4KIfI5mo8C78PR-wAZsMmS-en0WlCz2Rtn-iw&s",
+      "lenderName": "DHARSIKA SK",
+      "lenderEmail": "skdharsika@gmail.com",
+      "status": "Available",
+      "id": "LtPlBRSS0c0",
+      "borrowerName": "",
+      "borrowerEmail": ""
+    },
+    {
+      "title": "DSA Book",
+      "category": "Textbooks",
+      "condition": "Good",
+      "maxDays": "3",
+      "pickupSpot": "CSE Block",
+      "description": "should be returned within 5 days",
+      "image": "",
+      "lenderName": "Kavya",
+      "lenderEmail": "kavya@kongu.edu",
+      "status": "Requested",
+      "id": "YjICbTZfIrY",
+      "borrowerName": "DHARSIKA SK",
+      "borrowerEmail": "skdharsika@gmail.com"
+    }
+  ],
+  "rentals": [
+    {
+      "itemId": "LtPlBRSS0c0",
+      "itemTitle": "scientific calc",
+      "lenderEmail": "skdharsika@gmail.com",
+      "borrowerName": "Kavya",
+      "borrowerEmail": "kavya@kongu.edu",
+      "status": "Requested",
+      "id": "q3Va5LhafM4"
+    },
+    {
+      "itemId": "YjICbTZfIrY",
+      "itemTitle": "DSA Book",
+      "lenderEmail": "kavya@kongu.edu",
+      "borrowerName": "DHARSIKA SK",
+      "borrowerEmail": "skdharsika@gmail.com",
+      "status": "Requested",
+      "id": "7Vn6iBp1imQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
